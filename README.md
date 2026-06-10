@@ -29,24 +29,28 @@ AI-Powered-Email-Reply-Assistant
 
 Watch the project demo here:
 
-**🎥 Demo:**
+🎥 Demo:
 https://drive.google.com/file/d/1eM4fYoYgPwHXnlr5G5p_BGnIdeMpdwFi/view?usp=sharing
 
 ## How to Run
 
 ### Backend
 
-Go to backend folder:
+Go to the backend folder:
 
 ```bash
 cd backend
 ```
 
-Add your Gemini API key in `application.properties`.
+Configure your Gemini API key using an environment variable.
+
+Example:
 
 ```properties
-gemini.api.key=YOUR_API_KEY
+gemini.api.key=${GEMINI_API_KEY}
 ```
+
+The repository contains placeholder configuration values only. The actual API key is not stored in the source code.
 
 Start the backend:
 
@@ -74,14 +78,14 @@ http://localhost:5173
 
 While building this project I learned:
 
-* How to integrate Gemini API with Spring Boot
-* Handling API requests between React and Spring Boot
+* Integrating Gemini API with Spring Boot
+* Handling API communication between React and Spring Boot
 * Managing CORS configuration
 * Structuring a full-stack application
-* Using environment variables and API keys securely
+* Using environment variables for secure API key management
 
 ## Author
 
 Pawan Katkhede
 
-This project was created as a learning project to improve my full-stack development skills and gain hands-on experience with AI integration.
+
